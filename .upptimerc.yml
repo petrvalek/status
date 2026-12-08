@@ -34,10 +34,6 @@ sites:
       - 200
       - 301
 
-  # ── TEST (dočasné) ──
-  - name: Test upozornění (dočasné)
-    url: https://upptime-test-neexistuje.valekpetr.com
-
 status-website:
   cname: status.valekpetr.com
   name: Stav služeb
