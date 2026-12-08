@@ -38,7 +38,7 @@ status-website:
   cname: status.valekpetr.com
   name: Stav služeb
   introTitle: "**Stav služeb** – přehled dostupnosti webů"
-  introMessage: Weby jsou automaticky kontrolovány každých 5 minut. Při výpadku jsme upozorněni a řešíme ho. Kontakt: [valekpetr.com](https://valekpetr.com).
+  introMessage: "Weby jsou automaticky kontrolovány každých 5 minut. Při výpadku jsme upozorněni a řešíme ho. Kontakt: [valekpetr.com](https://valekpetr.com)."
   navbar:
     - title: Stav
       href: /
