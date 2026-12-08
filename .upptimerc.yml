@@ -1,31 +1,102 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: petrvalek
+repo: status
+
+# Issues are opened on outage and assigned here -> e-mail notification
+assignees:
+  - petrvalek
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  # ── Hotely KH ─────────────────────────────────────────────
+  - name: Hotely KH – rozcestník
+    url: https://www.hotelykh.cz
+    maxResponseTime: 5000
+    __dangerous__body_down_if_text_missing: "Hotely Kutná Hora"
+  - name: Hotely KH – Garni Hotel
+    url: https://garni.hotelykh.cz
+    maxResponseTime: 5000
+    __dangerous__body_down_if_text_missing: "Garni Hotel"
+  - name: Hotely KH – Hotel U Vlašského dvora
+    url: https://uvlasskehodvora.hotelykh.cz
+    maxResponseTime: 5000
+    __dangerous__body_down_if_text_missing: "Hotel U Vlašského dvora"
+  - name: Hotely KH – Apartmány U Vlašského dvora
+    url: https://apartmany.hotelykh.cz
+    maxResponseTime: 5000
+    __dangerous__body_down_if_text_missing: "Apartmány U Vlašského dvora"
+  - name: Hotely KH – Vila Fénix
+    url: https://vilafenix.cz
+    maxResponseTime: 5000
+    __dangerous__body_down_if_text_missing: "Vila Fénix"
+  - name: Hotely KH – Vila Fénix (přesměrování vila-fenix.cz)
+    url: https://vila-fenix.cz
+    maxResponseTime: 5000
+    expectedStatusCodes:
+      - 200
+      - 301
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.valekpetr.com
+  name: Stav služeb
+  introTitle: "**Stav služeb** – přehled dostupnosti webů"
+  introMessage: Weby jsou automaticky kontrolovány každých 5 minut. Při výpadku jsme upozorněni a řešíme ho. Kontakt: [valekpetr.com](https://valekpetr.com).
   navbar:
-    - title: Status
+    - title: Stav
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: valekpetr.com
+      href: https://valekpetr.com
+  i18n:
+    activeIncidents: Aktuální incidenty
+    allSystemsOperational: Všechny služby fungují
+    incidentReport: "Incident #$NUMBER →"
+    activeIncidentSummary: Otevřeno $DATE, $POSTS příspěvků
+    anIncidentReport: Hlášení incidentu
+    pastIncidents: Minulé incidenty
+    pastIncidentsSummary: Uzavřeno $DATE, $POSTS příspěvků
+    pastIncidentsResolved: Vyřešeno za $MINUTES minut, $POSTS příspěvků
+    liveStatus: Aktuální stav
+    overallUptime: "Celková dostupnost: $UPTIME"
+    averageResponseTime: "Průměrná odezva: $TIMEms"
+    up: V pořádku
+    down: Nedostupné
+    degraded: Zpomalené
+    ms: ms
+    loading: Načítání
+    navGitHub: GitHub
+    footer: Status stránka · valekpetr.com
+    rateLimitExceededTitle: Překročen limit požadavků
+    rateLimitExceededIntro: Překročili jste počet požadavků za hodinu. Zkuste to prosím později.
+    errorTitle: Došlo k chybě
+    errorIntro: Data se nepodařilo načíst. Zkuste to prosím později.
+    errorText: Chyba
+    errorHome: Zpět na úvod
+    pastScheduledMaintenance: Proběhlá plánovaná údržba
+    scheduledMaintenance: Plánovaná údržba
+    scheduledMaintenanceSummaryStarted: Začátek $DATE, délka $DURATION minut
+    scheduledMaintenanceSummaryStarts: Začne $DATE, délka $DURATION minut
+    startedAt: Začátek
+    startsAt: Začne
+    duration: Délka
+    durationMin: $DURATION minut
+    incidentDetails: Detail incidentu
+    incidentFixed: Vyřešeno
+    incidentOngoing: Probíhá
+    incidentOpenedAt: Otevřeno
+    incidentClosedAt: Uzavřeno
+    incidentSubscribe: Odebírat novinky
+    incidentViewOnGitHub: Zobrazit na GitHubu
+    incidentCommentSummary: Napsal(a) $AUTHOR, $DATE
+    incidentBack: ← Zpět na všechny incidenty
+    pastIncidentsDetails: Minulé incidenty
+    responseTimeDay: Odezva za 24 hodin
+    responseTimeWeek: Odezva za 7 dní
+    responseTimeMonth: Odezva za 30 dní
+    responseTimeYear: Odezva za rok
+    sevenDays: 7 dní
+    thirtyDays: 30 dní
+    oneYear: 1 rok
+    allTime: Celkem
+    duration24h: 24 hodin
+    duration7d: 7 dní
+    duration30d: 30 dní
+    duration1y: 1 rok
+    durationAll: Celkem
